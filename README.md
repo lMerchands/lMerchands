@@ -1,5 +1,5 @@
 <h1 align="center" style="color: #FFFFFF;"> Greetings GitHub! </h1>
-<h2 align="center" style="color: #DADADA;"> Welcome to my repository :D! </h2>
+<h2 align="center" style="color: #DADADA;"> Welcome to my repository! </h2>
 
 <h3 align="left"> Wanna get to know me? </h3>
 
