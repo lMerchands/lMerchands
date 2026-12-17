@@ -18,4 +18,4 @@ ML Engineer in Bogotá, Colombia. I design models from data and take them to pro
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/juan-merchan-ds)
+[Portfolio](https://lmerchands.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-merchan-ds)
